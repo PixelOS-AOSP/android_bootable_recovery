@@ -16,6 +16,23 @@
       "message": "in my opinion this just looks bad.",
       "revId": "7caf61e62bedd35516728bdd7a857afbce444aab",
       "serverId": "58543e18-2196-4633-8043-7787712585ad"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d05e21f_40c18232",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000151
+      },
+      "writtenOn": "2026-10-30T19:49:27Z",
+      "side": 1,
+      "message": "I asked AI to make a quick mockup, and if it looks anything like this... I\u0027m not really sold on it.\n\nhttps://imgur.com/a/kSSzZ7L",
+      "revId": "7caf61e62bedd35516728bdd7a857afbce444aab",
+      "serverId": "58543e18-2196-4633-8043-7787712585ad"
     }
   ]
 }
