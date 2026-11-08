@@ -35,6 +35,9 @@ on init
     chown root shell /tmp
     chmod 0775 /tmp
 
+    mkdir /dev/tmp 0755 root root
+    mount tmpfs tmpfs /dev/tmp mode=0755,uid=0,gid=0
+
     mkdir /storage 0050 root sdcard_r
     mount tmpfs tmpfs /storage mode=0050,uid=0,gid=1028
 
