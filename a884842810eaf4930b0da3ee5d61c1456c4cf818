@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6fc07054_b8de6d84",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000151
+      },
+      "writtenOn": "2026-11-15T23:42:05Z",
+      "side": 1,
+      "message": "Is adding another tmpfs mount to recovery really necessary just to accommodate Magisk? Recovery already provides /tmp for temporary files. Wouldn\u0027t it make more sense to fix the installer instead?",
+      "revId": "a884842810eaf4930b0da3ee5d61c1456c4cf818",
+      "serverId": "58543e18-2196-4633-8043-7787712585ad"
+    }
+  ]
+}
