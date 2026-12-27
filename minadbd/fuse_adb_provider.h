@@ -33,7 +33,22 @@ class FuseAdbDataProvider : public FuseDataProvider {
     return fd_ != -1;
   }
 
+  // Reads out the blocks that are still in flight, so that the host is ready for the next command.
+  void Close() override;
+
  private:
+  bool RequestBlocks(uint32_t max_pending_blocks) const;
+  bool DiscardPendingBlocks() const;
+
   // The underlying source to read data from (i.e. the one that talks to the host).
   int fd_;
+
+  // The host answers requests in order, so the blocks in flight are always the
+  // |pending_blocks_| consecutive blocks starting at |next_block_|.
+  mutable uint32_t next_block_ = 0;
+  mutable uint32_t pending_blocks_ = 0;
+
+  // Set on any I/O error. The blocks in flight are unknown from then on, and waiting for one that
+  // the host was never asked for would hang.
+  mutable bool failed_ = false;
 };
